@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:38:05.740Z",
+  "generated_at": "2026-12-03T17:36:06.987Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1638,6 +1638,19 @@
       "last_pushed_at": "2026-12-02T18:38:05.160Z",
       "language": "python",
       "lines": 67
+    },
+    "problem:1893": {
+      "kind": "problem",
+      "id": "1893",
+      "title": "Shi-Malik Normalized Cut: Random-Walk Escape Probabilities and the Spectral Bipartition",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1893",
+      "path": "problems/1893-shi-malik-normalized-cut-random-walk-escape-probabilities-and-the-spectral-bipartition",
+      "first_solved_at": "2026-12-03T17:36:06.290Z",
+      "last_pushed_at": "2026-12-03T17:36:06.290Z",
+      "language": "python",
+      "lines": 94
     }
   }
 }
