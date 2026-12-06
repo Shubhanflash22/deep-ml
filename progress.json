@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:45:13.777Z",
+  "generated_at": "2026-12-06T15:39:18.856Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1677,6 +1677,19 @@
       "last_pushed_at": "2026-12-05T17:45:13.954Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:2515": {
+      "kind": "problem",
+      "id": "2515",
+      "title": "Discovering Words: Cut a Letter Stream Where Prediction Error Rises",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/2515",
+      "path": "problems/2515-discovering-words-cut-a-letter-stream-where-prediction-error-rises",
+      "first_solved_at": "2026-12-06T15:39:19.818Z",
+      "last_pushed_at": "2026-12-06T15:39:19.818Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
