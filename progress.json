@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:18:13.576Z",
+  "generated_at": "2026-12-07T18:19:24.012Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1690,6 +1690,19 @@
       "last_pushed_at": "2026-12-06T15:39:19.818Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:1993": {
+      "kind": "problem",
+      "id": "1993",
+      "title": "Routing Replay for MoE RL: Measure Rollout-Trainer Routing Mismatch and Replay It",
+      "difficulty": "medium",
+      "category": "Mixture of Experts",
+      "url": "https://www.deep-ml.com/problems/1993",
+      "path": "problems/1993-routing-replay-for-moe-rl-measure-rollout-trainer-routing-mismatch-and-replay-it",
+      "first_solved_at": "2026-12-07T18:19:23.104Z",
+      "last_pushed_at": "2026-12-07T18:19:23.104Z",
+      "language": "python",
+      "lines": 78
     }
   }
 }
