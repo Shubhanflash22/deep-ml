@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:19:24.012Z",
+  "generated_at": "2026-12-08T16:20:06.922Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1703,6 +1703,19 @@
       "last_pushed_at": "2026-12-07T18:19:23.104Z",
       "language": "python",
       "lines": 78
+    },
+    "problem:1852": {
+      "kind": "problem",
+      "id": "1852",
+      "title": "A Kernel Zoo: ARD, Matern, Periodic, Sums, Products and GP Prior Samples",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1852",
+      "path": "problems/1852-a-kernel-zoo-ard-matern-periodic-sums-products-and-gp-prior-samples",
+      "first_solved_at": "2026-12-08T16:20:07.079Z",
+      "last_pushed_at": "2026-12-08T16:20:07.079Z",
+      "language": "python",
+      "lines": 74
     }
   }
 }
