@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:20:06.922Z",
+  "generated_at": "2026-12-09T19:41:44.068Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1716,6 +1716,19 @@
       "last_pushed_at": "2026-12-08T16:20:07.079Z",
       "language": "python",
       "lines": 74
+    },
+    "problem:710": {
+      "kind": "problem",
+      "id": "710",
+      "title": "Additive vs. Concatenated Action Conditioning in Transformers",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/710",
+      "path": "problems/0710-additive-vs-concatenated-action-conditioning-in-transformers",
+      "first_solved_at": "2026-12-09T19:41:45.554Z",
+      "last_pushed_at": "2026-12-09T19:41:45.554Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
