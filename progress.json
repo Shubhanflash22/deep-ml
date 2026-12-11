@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:26:18.136Z",
+  "generated_at": "2026-12-11T18:48:43.607Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -959,7 +959,7 @@
       "url": "https://www.deep-ml.com/problems/1149",
       "path": "problems/1149-dynamic-programming-drills-knapsack-and-grid-paths",
       "first_solved_at": "2026-10-07T15:19:40.718Z",
-      "last_pushed_at": "2026-10-07T15:19:40.718Z",
+      "last_pushed_at": "2026-12-11T18:48:44.008Z",
       "language": "python",
       "lines": 90
     },
