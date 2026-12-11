@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:48:43.607Z",
+  "generated_at": "2026-12-11T18:50:01.381Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1742,6 +1742,19 @@
       "last_pushed_at": "2026-12-10T16:26:17.343Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:2719": {
+      "kind": "problem",
+      "id": "2719",
+      "title": "D4RT: Sampling the Training Queries",
+      "difficulty": "medium",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/2719",
+      "path": "problems/2719-d4rt-sampling-the-training-queries",
+      "first_solved_at": "2026-12-11T18:50:01.685Z",
+      "last_pushed_at": "2026-12-11T18:50:01.685Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
