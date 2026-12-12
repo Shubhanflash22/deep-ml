@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:50:01.381Z",
+  "generated_at": "2026-12-12T17:36:56.208Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1755,6 +1755,19 @@
       "last_pushed_at": "2026-12-11T18:50:01.685Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:1376": {
+      "kind": "problem",
+      "id": "1376",
+      "title": "Effective Rank of a Representation Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1376",
+      "path": "problems/1376-effective-rank-of-a-representation-matrix",
+      "first_solved_at": "2026-12-12T17:36:55.272Z",
+      "last_pushed_at": "2026-12-12T17:36:55.272Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
