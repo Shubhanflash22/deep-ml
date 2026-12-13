@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:36:56.208Z",
+  "generated_at": "2026-12-13T18:13:24.304Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1768,6 +1768,19 @@
       "last_pushed_at": "2026-12-12T17:36:55.272Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:616": {
+      "kind": "problem",
+      "id": "616",
+      "title": "Policy Gradient with Softmax Action Selection",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/616",
+      "path": "problems/0616-policy-gradient-with-softmax-action-selection",
+      "first_solved_at": "2026-12-13T18:13:23.988Z",
+      "last_pushed_at": "2026-12-13T18:13:23.988Z",
+      "language": "python",
+      "lines": 50
     }
   }
 }
