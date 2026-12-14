@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**137** solved · 136 problems · 1 labs · 0 math · 0 intuition
+**138** solved · 137 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -118,6 +118,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [SGD with Momentum Step](https://www.deep-ml.com/problems/1235) | medium | 2026-10-01 | [solution](problems/1235-sgd-with-momentum-step) |
 | [Sigmoidal Accuracy-to-Log-Likelihood Scaling Law Fit](https://www.deep-ml.com/problems/790) | medium | 2026-09-09 | [solution](problems/0790-sigmoidal-accuracy-to-log-likelihood-scaling-law-fit) |
 | [Speculative Decoding Acceptance Rate vs Temperature](https://www.deep-ml.com/problems/433) | medium | 2026-07-27 | [solution](problems/0433-speculative-decoding-acceptance-rate-vs-temperature) |
+| [t-SNE Affinities: Perplexity Calibration by Binary Search](https://www.deep-ml.com/problems/1885) | medium | 2026-12-14 | [solution](problems/1885-t-sne-affinities-perplexity-calibration-by-binary-search) |
 | [Temperature Decay Scheduler](https://www.deep-ml.com/problems/231) | medium | 2026-08-26 | [solution](problems/0231-temperature-decay-scheduler) |
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-11-24 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |
 | [The InfoNCE Critic Loss of Contrastive RL](https://www.deep-ml.com/problems/2776) | medium | 2026-12-05 | [solution](problems/2776-the-infonce-critic-loss-of-contrastive-rl) |

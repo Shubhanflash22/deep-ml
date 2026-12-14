@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:13:24.304Z",
+  "generated_at": "2026-12-14T18:49:23.150Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1781,6 +1781,19 @@
       "last_pushed_at": "2026-12-13T18:13:23.988Z",
       "language": "python",
       "lines": 50
+    },
+    "problem:1885": {
+      "kind": "problem",
+      "id": "1885",
+      "title": "t-SNE Affinities: Perplexity Calibration by Binary Search",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1885",
+      "path": "problems/1885-t-sne-affinities-perplexity-calibration-by-binary-search",
+      "first_solved_at": "2026-12-14T18:49:23.308Z",
+      "last_pushed_at": "2026-12-14T18:49:23.308Z",
+      "language": "python",
+      "lines": 57
     }
   }
 }
