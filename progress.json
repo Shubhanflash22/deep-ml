@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:03:32.428Z",
+  "generated_at": "2026-12-16T17:47:21.453Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1807,6 +1807,19 @@
       "last_pushed_at": "2026-12-15T19:03:33.127Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:1006": {
+      "kind": "problem",
+      "id": "1006",
+      "title": "Implement a Sequential Container for Neural Network Layers",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1006",
+      "path": "problems/1006-implement-a-sequential-container-for-neural-network-layers",
+      "first_solved_at": "2026-12-16T17:47:22.446Z",
+      "last_pushed_at": "2026-12-16T17:47:22.446Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }

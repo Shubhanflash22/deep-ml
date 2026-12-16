@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**139** solved · 138 problems · 1 labs · 0 math · 0 intuition
+**140** solved · 139 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Flip an Image Horizontally or Vertically](https://www.deep-ml.com/problems/238) | easy | 2026-11-08 | [solution](problems/0238-flip-an-image-horizontally-or-vertically) |
 | [Graph Readout and Mini-Batching with a Batch Vector](https://www.deep-ml.com/problems/1479) | easy | 2026-10-24 | [solution](problems/1479-graph-readout-and-mini-batching-with-a-batch-vector) |
 | [Immutable Arrays: Functional Updates with .at](https://www.deep-ml.com/problems/1324) | easy | 2026-10-30 | [solution](problems/1324-immutable-arrays-functional-updates-with-at) |
+| [Implement a Sequential Container for Neural Network Layers](https://www.deep-ml.com/problems/1006) | easy | 2026-12-16 | [solution](problems/1006-implement-a-sequential-container-for-neural-network-layers) |
 | [Implement Compressed Row Sparse Matrix (CSR) Format Conversion](https://www.deep-ml.com/problems/65) | easy | 2026-08-13 | [solution](problems/0065-implement-compressed-row-sparse-matrix-csr-format-conversion) |
 | [Implement Early Stopping Based on Validation Loss](https://www.deep-ml.com/problems/135) | easy | 2026-09-22 | [solution](problems/0135-implement-early-stopping-based-on-validation-loss) |
 | [Implement F-Score Calculation for Binary Classification](https://www.deep-ml.com/problems/61) | easy | 2026-11-06 | [solution](problems/0061-implement-f-score-calculation-for-binary-classification) |
