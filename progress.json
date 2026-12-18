@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:22:21.796Z",
+  "generated_at": "2026-12-18T18:03:52.090Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1833,6 +1833,19 @@
       "last_pushed_at": "2026-12-17T18:22:22.567Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:2650": {
+      "kind": "problem",
+      "id": "2650",
+      "title": "Remove Benchmark 13-Grams From the Training Data: 200-Character Windows, Pieces and Two Count Rules",
+      "difficulty": "hard",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/2650",
+      "path": "problems/2650-remove-benchmark-13-grams-from-the-training-data-200-character-windows-pieces-and-two-count-rules",
+      "first_solved_at": "2026-12-18T18:03:52.929Z",
+      "last_pushed_at": "2026-12-18T18:03:52.929Z",
+      "language": "python",
+      "lines": 116
     }
   }
 }
