@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:03:52.090Z",
+  "generated_at": "2026-12-19T17:42:08.108Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1846,6 +1846,19 @@
       "last_pushed_at": "2026-12-18T18:03:52.929Z",
       "language": "python",
       "lines": 116
+    },
+    "problem:2782": {
+      "kind": "problem",
+      "id": "2782",
+      "title": "Score Matching Loss at a Fixed Diffusion Time: Train, Test and the Generalisation Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2782",
+      "path": "problems/2782-score-matching-loss-at-a-fixed-diffusion-time-train-test-and-the-generalisation-loss",
+      "first_solved_at": "2026-12-19T17:42:08.380Z",
+      "last_pushed_at": "2026-12-19T17:42:08.380Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
