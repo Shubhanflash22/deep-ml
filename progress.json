@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:08:15.967Z",
+  "generated_at": "2026-12-21T16:28:15.835Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1872,6 +1872,19 @@
       "last_pushed_at": "2026-12-20T18:08:17.385Z",
       "language": "python",
       "lines": 84
+    },
+    "problem:505": {
+      "kind": "problem",
+      "id": "505",
+      "title": "Computing Optimal Model Size with Scaling Laws",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/505",
+      "path": "problems/0505-computing-optimal-model-size-with-scaling-laws",
+      "first_solved_at": "2026-12-21T16:28:16.356Z",
+      "last_pushed_at": "2026-12-21T16:28:16.356Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
