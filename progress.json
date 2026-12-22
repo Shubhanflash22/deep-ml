@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:28:15.835Z",
+  "generated_at": "2026-12-22T18:28:01.555Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1885,6 +1885,19 @@
       "last_pushed_at": "2026-12-21T16:28:16.356Z",
       "language": "python",
       "lines": 47
+    },
+    "problem:2366": {
+      "kind": "problem",
+      "id": "2366",
+      "title": "NoPE: Position from the Causal Mask Alone",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2366",
+      "path": "problems/2366-nope-position-from-the-causal-mask-alone",
+      "first_solved_at": "2026-12-22T18:28:02.350Z",
+      "last_pushed_at": "2026-12-22T18:28:02.350Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
