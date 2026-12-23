@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**149** solved · 148 problems · 1 labs · 0 math · 0 intuition
+**150** solved · 149 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Convert Vector to Diagonal Matrix](https://www.deep-ml.com/problems/35) | easy | 2026-11-18 | [solution](problems/0035-convert-vector-to-diagonal-matrix) |
 | [Discovering Words: Cut a Letter Stream Where Prediction Error Rises](https://www.deep-ml.com/problems/2515) | easy | 2026-12-06 | [solution](problems/2515-discovering-words-cut-a-letter-stream-where-prediction-error-rises) |
 | [Embedding Layer as One-Hot Matrix Multiplication](https://www.deep-ml.com/problems/947) | easy | 2026-08-01 | [solution](problems/0947-embedding-layer-as-one-hot-matrix-multiplication) |
+| [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-23 | [solution](problems/1103-filter-rows-with-where) |
 | [Flip an Image Horizontally or Vertically](https://www.deep-ml.com/problems/238) | easy | 2026-11-08 | [solution](problems/0238-flip-an-image-horizontally-or-vertically) |
 | [Graph Readout and Mini-Batching with a Batch Vector](https://www.deep-ml.com/problems/1479) | easy | 2026-10-24 | [solution](problems/1479-graph-readout-and-mini-batching-with-a-batch-vector) |
 | [Immutable Arrays: Functional Updates with .at](https://www.deep-ml.com/problems/1324) | easy | 2026-10-30 | [solution](problems/1324-immutable-arrays-functional-updates-with-at) |

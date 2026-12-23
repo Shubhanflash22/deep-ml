@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:47:32.598Z",
+  "generated_at": "2026-12-23T16:48:04.641Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -1935,6 +1935,19 @@
       "path": "problems/1105-remove-duplicates-with-distinct",
       "first_solved_at": "2026-12-23T16:47:33.616Z",
       "last_pushed_at": "2026-12-23T16:47:33.616Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1103": {
+      "kind": "problem",
+      "id": "1103",
+      "title": "Filter rows with WHERE",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1103",
+      "path": "problems/1103-filter-rows-with-where",
+      "first_solved_at": "2026-12-23T16:48:05.968Z",
+      "last_pushed_at": "2026-12-23T16:48:05.968Z",
       "language": "sql",
       "lines": 4
     }
