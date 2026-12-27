@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:36:04.713Z",
+  "generated_at": "2026-12-27T16:28:07.281Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -2015,6 +2015,19 @@
       "last_pushed_at": "2026-12-26T16:36:03.574Z",
       "language": "sql",
       "lines": 10
+    },
+    "problem:1249": {
+      "kind": "problem",
+      "id": "1249",
+      "title": "Monthly Average Product Rating",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1249",
+      "path": "problems/1249-monthly-average-product-rating",
+      "first_solved_at": "2026-12-27T16:28:07.755Z",
+      "last_pushed_at": "2026-12-27T16:28:07.755Z",
+      "language": "sql",
+      "lines": 7
     }
   }
 }
