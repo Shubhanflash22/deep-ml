@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**159** solved · 158 problems · 1 labs · 0 math · 0 intuition
+**160** solved · 159 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Convert RGB Image to Grayscale](https://www.deep-ml.com/problems/237) | easy | 2026-08-16 | [solution](problems/0237-convert-rgb-image-to-grayscale) |
 | [Convert Vector to Diagonal Matrix](https://www.deep-ml.com/problems/35) | easy | 2026-11-18 | [solution](problems/0035-convert-vector-to-diagonal-matrix) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-24 | [solution](problems/1107-count-rows-per-group) |
+| [COUNT(*), COUNT(column) and COALESCE on Missing Values](https://www.deep-ml.com/problems/2219) | easy | 2026-12-31 | [solution](problems/2219-count-count-column-and-coalesce-on-missing-values) |
 | [Customers Who Never Placed an Order](https://www.deep-ml.com/problems/1460) | easy | 2026-12-28 | [solution](problems/1460-customers-who-never-placed-an-order) |
 | [Delete Duplicate Emails Keeping One](https://www.deep-ml.com/problems/1112) | easy | 2026-12-26 | [solution](problems/1112-delete-duplicate-emails-keeping-one) |
 | [Discovering Words: Cut a Letter Stream Where Prediction Error Rises](https://www.deep-ml.com/problems/2515) | easy | 2026-12-06 | [solution](problems/2515-discovering-words-cut-a-letter-stream-where-prediction-error-rises) |

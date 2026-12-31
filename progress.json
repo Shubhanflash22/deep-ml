@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:50:44.045Z",
+  "generated_at": "2026-12-31T16:39:01.411Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -2067,6 +2067,19 @@
       "last_pushed_at": "2026-12-30T16:50:43.949Z",
       "language": "sql",
       "lines": 9
+    },
+    "problem:2219": {
+      "kind": "problem",
+      "id": "2219",
+      "title": "COUNT(*), COUNT(column) and COALESCE on Missing Values",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2219",
+      "path": "problems/2219-count-count-column-and-coalesce-on-missing-values",
+      "first_solved_at": "2026-12-31T16:39:01.456Z",
+      "last_pushed_at": "2026-12-31T16:39:01.456Z",
+      "language": "sql",
+      "lines": 10
     }
   }
 }
