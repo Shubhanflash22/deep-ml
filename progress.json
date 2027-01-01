@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:39:01.411Z",
+  "generated_at": "2027-01-01T18:02:12.279Z",
   "items": {
     "problem:834": {
       "kind": "problem",
@@ -2080,6 +2080,19 @@
       "last_pushed_at": "2026-12-31T16:39:01.456Z",
       "language": "sql",
       "lines": 10
+    },
+    "problem:2220": {
+      "kind": "problem",
+      "id": "2220",
+      "title": "Users Whose First Post Came on Signup Day",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2220",
+      "path": "problems/2220-users-whose-first-post-came-on-signup-day",
+      "first_solved_at": "2027-01-01T18:02:13.755Z",
+      "last_pushed_at": "2027-01-01T18:02:13.755Z",
+      "language": "sql",
+      "lines": 17
     }
   }
 }
